@@ -14,7 +14,7 @@ class Animal {
 
 class Dog extends Animal {
 	bark(){
-		console.log("wroof");
+		console.log("woof");
 	}
 }
 
