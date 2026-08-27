@@ -14,14 +14,14 @@ class Animal {
 
 class Dog extends Animal {
 	purr(){
-		console.log("purr");
+		console.log("wroof");
 	}
 }
 
 
 class Cat extends Animal {
 	bark(){
-		console.log("woof")
+		console.log("purr")
 	}
 }
 
